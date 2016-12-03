@@ -8,6 +8,15 @@ https://indrabasak.wordpress.com/2016/04/07/swagger-2-integration-with-spring-re
 
 https://docs.mongodb.com/v3.2/core/data-model-design/#data-modeling-embedding
 
+#MongoDB 
+
+http://kubecloud.io/embedded-mongo-testing/
+https://github.com/flapdoodle-oss/de.flapdoodle.embed.mongo
+
+ 
+
+
+
 
 
 
