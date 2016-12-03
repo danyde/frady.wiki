@@ -1,7 +1,8 @@
 #Spring REST API Documentation
 
 http://www.baeldung.com/swagger-2-documentation-for-spring-rest-api
-
+https://indrabasak.wordpress.com/2016/04/06/swagger-for-the-rest-of-us/
+https://indrabasak.wordpress.com/2016/04/07/swagger-2-integration-with-spring-rest/
 
 #MongoDB Data modeling 
 
