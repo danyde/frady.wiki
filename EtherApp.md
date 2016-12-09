@@ -6,4 +6,5 @@ https://www.openchain.org/
 https://www.b9lab.com/
 https://blog.ethereum.org/2015/08/07/on-public-and-private-blockchains/
 https://chain.com/about/
+http://chainskills.com/2016/11/21/what-qualifies-as-a-blockchain/
 
