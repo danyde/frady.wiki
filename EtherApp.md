@@ -8,7 +8,6 @@
 #https://chain.com/about/
 #http://chainskills.com/2016/11/21/what-qualifies-as-a-blockchain/
 #https://www.blockstars.io/blog/
-vhttps://www.assetcha.in/what-is-assetchain
-
+#https://www.assetcha.in/what-is-assetchain
 #https://tendermint.com/docs/guides/app-architecture
-
+#https://monax.io/
