@@ -18,8 +18,7 @@ http://jamesknelson.com/which-build-system-should-i-use-for-my-javascript-app/
 https://www.quora.com/What-are-the-differences-between-NPM-Bower-Grunt-Gulp-Webpack-Browserify-Slush-Yeoman-and-Express
 
 
-
-
-
-
+# Directive formulaire
+https://github.com/sitepoint-editors/ngDirectiveForms/blob/master/app/views/directives/productA.html
+https://www.sitepoint.com/form-based-directives-angularjs/
 
