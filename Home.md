@@ -22,3 +22,15 @@ https://www.quora.com/What-are-the-differences-between-NPM-Bower-Grunt-Gulp-Webp
 https://github.com/sitepoint-editors/ngDirectiveForms/blob/master/app/views/directives/productA.html
 https://www.sitepoint.com/form-based-directives-angularjs/
 
+# ggd
+
+Business Error
+* If client is not found for a specific product throw an BusinessException and and in the job listenerer --> log the event in a file;  
+-  Describe all the business error: 
+         -  ORA- :  product already existing  ---  10
+         -  FileNotFound  : specified the file that is not  found    5  
+         -  
+
+ 
+                                
+
